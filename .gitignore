@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+chat_history.txt
+chroma_db/
+*.sqlite3
